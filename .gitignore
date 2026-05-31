@@ -1,0 +1,14 @@
+# Credentials
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Output data
+search_terms_data/
